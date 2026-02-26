@@ -1,0 +1,120 @@
+body{
+  margin: 0;
+  color: white;
+  background-image: url(https://4kwallpapers.com/images/wallpapers/gradient-background-6016x3384-11027.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: right top;
+  background-attachment: fixed;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+img{
+  width: 200px;
+  height: 300px;
+  clip-path: circle();
+  shape-outside: circle();
+}
+h1{
+  font-family: 'Belgrano';
+  font-size: 80px;
+  font-weight: bold;
+  text-shadow: 3px 3px 3px #3f3e3e;
+}
+h4 {
+  font-size: 25;
+}
+a:visited {
+  color: #ffffff;
+}
+a:link {
+  color: #001aff;
+}
+nav a{
+  color: white;
+  text-decoration: none;
+}
+nav a:hover{
+  background-color: rgba(255, 255, 255, 0.199);
+  padding: 10px;
+  border-radius: 10px;
+  transition: 0.1s;
+}
+table, th, td {
+  border: 1px solid rgb(255, 255, 255);
+  border-collapse: collapse;
+  padding: 10px;
+}
+footer{
+  background-color: rgba(40,40,40,.6);
+}
+.NavBar{
+  padding: 10px;
+  text-align: right;
+}
+.header{ 
+  background-color: rgba(40,40,40,.35);
+  text-align: center;
+  padding: 10px;
+}
+.Title{
+  font-size: 16px;
+  margin-top: 10px;
+  font-weight: bold;
+}
+.Contact{
+  font-size: 12px; 
+  font-weight: bold;
+}
+.info{ 
+  text-align: left;
+  background-color: rgb(40,40,40,.35);
+  padding: 20px;
+  margin: 40px auto;
+  max-width: 900px;
+  border-style: solid;
+  border-color: rgba(40,40,40,.35);
+  border-radius: 20px;
+}
+.info:hover{
+  background-color: rgba(61, 61, 61, 0.199);
+}
+.Welc{
+  align-items: center;  
+  text-align: center;
+  padding: 20px;;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  min-height: 80vh;
+}
+.copyright{
+  color: #9b9b9b;
+  text-align: center;
+  justify-content: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+.FooterContactInfo {
+  text-align: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 600px) {
+  .Content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (min-width: 950px) {
+  .Content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
